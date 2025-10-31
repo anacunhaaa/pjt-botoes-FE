@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controlador de Efeitos Visuais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Controlador de Efeitos Visuais</h1>
+        <p>Brinque com a aparência do container principal usando os botões abaixo!</p>
+    </header>
+
+    <main>
+        <div id="container-principal">
+            <p id="texto-principal">
+                Clique nos botões para mudar minha cor, tamanho, borda e muito mais!
+            </p>
+        </div>
+
+        <section id="controles">
+            <h2>🛠️ Controles de Estilo</h2>
+
+            <fieldset>
+                <legend>Cor de Fundo</legend>
+                <button class="btn-cor" data-cor="#3498db">Azul Claro</button>
+                <button class="btn-cor" data-cor="#2ecc71">Verde</button>
+                <button class="btn-cor" data-cor="#e74c3c">Vermelho</button>
+                <button class="btn-cor" data-cor="#f1c40f">Amarelo</button>
+                <button class="btn-cor" data-cor="transparent">Transparente</button>
+            </fieldset>
+
+            <fieldset>
+                <legend>Borda</legend>
+                <button class="btn-borda" data-borda="5px solid #2c3e50">Sólida Espessa</button>
+                <button class="btn-borda" data-borda="2px dashed #9b59b6">Tracejada Fina</button>
+                <button class="btn-borda" data-borda="10px double #e67e22">Dupla</button>
+                <button class="btn-borda" data-borda="none">Sem Borda</button>
+            </fieldset>
+
+            <fieldset>
+                <legend>Formato</legend>
+                <button class="btn-raio" data-raio="10px">Cantos Suaves</button>
+                <button class="btn-raio" data-raio="50px">Círculo/Pílula</button>
+                <button class="btn-raio" data-raio="0">Quadrado</button>
+            </fieldset>
+
+            <fieldset>
+                <legend>Sombra</legend>
+                <button class="btn-sombra" data-sombra="5px 5px 15px rgba(0,0,0,0.5)">Padrão</button>
+                <button class="btn-sombra" data-sombra="0 0 50px #3498db">Neon Azul</button>
+                <button class="btn-sombra" data-sombra="inset 0 0 10px #c0392b">Sombra Interna</button>
+                <button class="btn-sombra" data-sombra="none">Sem Sombra</button>
+            </fieldset>
+
+            <fieldset>
+                <legend>Efeito de Texto</legend>
+                <button class="btn-texto" data-texto-cor="#ffffff" data-texto-sombra="2px 2px #000000">Claro com Sombra</button>
+                <button class="btn-texto" data-texto-cor="#000000" data-texto-sombra="none">Escuro Padrão</button>
+                <button class="btn-texto-conteudo" data-conteudo="Tudo é dinâmico!">Mudar Conteúdo 1</button>
+                <button class="btn-texto-conteudo" data-conteudo="Olá, Mundo!">Mudar Conteúdo 2</button>
+            </fieldset>
+
+             <fieldset>
+                <legend>Ação</legend>
+                <button id="btn-reset">🔄 Resetar Tudo</button>
+            </fieldset>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
